@@ -1,8 +1,8 @@
 # Hourly Solana rotation: dip plus trend
 
-![make.fun bounty](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/jephanz/hourly-solana-dec23-20261225/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/jephanz/hourly-solana-dec23-20261225/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/jephanz/hourly-solana-dec23-20261225/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/jephanz/hourly-solana-dec23-20261225/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
 
 Built for make.fun's "Hourly Solana Trading Bot Challenge (Dec 23)" bounty:
 https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e
